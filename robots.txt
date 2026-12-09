@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /roy-portfolio/admin.html
+Sitemap: https://ngareroy.github.io/sitemap.xml
